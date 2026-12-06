@@ -11,7 +11,7 @@ This skill connects three tasks: read public X posts, prepare ordinary posts, an
 
 Use an available, authenticated X browser session. [OpenCLI](https://github.com/jackwener/OpenCLI) with its Browser Bridge is one supported route, not a bundled dependency. Check current installation instructions and `opencli twitter --help`; confirm the active account with `opencli twitter whoami` before writes. Never export cookies or tokens into a draft or repository.
 
-For a public status URL, `opencli twitter thread <status-url> -f json` returns the original post and conversation; identify the requested post by ID rather than assuming the first result is enough. Use `opencli twitter search <query> -f json` to find candidates. Open and read the full candidate before borrowing its structure. Compare an ordinary post with posts and a native Article with Articles. Report visible engagement with its observation date, not as an all-time ranking.
+For a public status URL, `opencli twitter thread <status-url> -f json` returns the original post and conversation, including available replies. A returned post may contain `quoted_tweet`, which is the post it quotes; this does not enumerate every quote of the original post. Identify the requested post by ID. For a native Article, use `opencli twitter article <article-url-or-id> -f json` and verify its title and body. Use `opencli twitter search <query> -f json` to find candidates. Open and read the full candidate before borrowing its structure. Compare an ordinary post with posts and a native Article with Articles. Report visible engagement with its observation date, not as an all-time ranking.
 
 ## Choose the format and prepare
 

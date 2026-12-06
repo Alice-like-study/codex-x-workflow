@@ -14,7 +14,7 @@ Example: “Use `$codex-x-workflow` to read this public X post, write one post i
 
 | Task | Route | Verified by maintainer |
 | --- | --- | --- |
-| Read a public X post and search X | OpenCLI + logged-in Browser Bridge | Yes |
+| Read public posts, conversations, available replies and quoted posts, native Articles, and search X | OpenCLI + logged-in Browser Bridge | Yes; `quoted_tweet` is the quote attached to a returned post, not a list of all quotes of it |
 | Preview ordinary post and image locally | Local preview | Yes |
 | Submit an ordinary public post | OpenCLI command available | Not yet independently read back on a real post |
 | Save a native Article with cover and inline images | Authenticated X editor | Yes, reloaded as a draft |
